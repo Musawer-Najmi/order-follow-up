@@ -2,6 +2,8 @@
 
 General overview of an n8n automation built for a made-to-order fashion retailer. Workflow files and business details are private.
 
+**[High-level design and flow diagrams](HLD.md)**
+
 ## The commercial task
 
 Every new order needs a confirmation, measurements and shipping updates. International customers need them by e-mail and in their own language.
